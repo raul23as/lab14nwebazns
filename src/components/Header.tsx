@@ -31,7 +31,7 @@ export default function Header() {
                 href="/about"
                 className="text-gray-700 hover:text-blue-600 transition"
               >
-                Sobre Mí
+                Sobre mí
               </Link>
             </li>
             <li>

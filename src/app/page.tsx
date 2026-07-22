@@ -13,7 +13,7 @@ export default function Home() {
         <div className="relative w-32 h-32 mx-auto mb-6">
           <Image
             src={personalInfo.avatar}
-            alt={personalInfo.name}
+            alt="Fotografía de Raúl Infante"
             fill
             className="rounded-full object-cover"
             priority
@@ -40,7 +40,7 @@ export default function Home() {
             href="/about"
             className="bg-gray-200 text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition"
           >
-            Sobre Mí
+            Sobre mí
           </Link>
         </div>
       </section>
